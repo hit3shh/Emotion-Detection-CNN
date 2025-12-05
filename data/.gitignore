@@ -1,0 +1,7 @@
+__pycache__/
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.zip
